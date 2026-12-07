@@ -1,4 +1,3 @@
-
 def get_sum(num1: int, num2: int) -> int:
     """
     Returns the sum of two integers.
@@ -18,6 +17,7 @@ def get_sum(num1: int, num2: int) -> int:
     elif isinstance(num1, bool) or isinstance(num2, bool):
         raise TypeError("Boolean values are not allowed")
     return num1 + num2
+
 
 def get_multiply(num1: int, num2: int) -> int:
     """
