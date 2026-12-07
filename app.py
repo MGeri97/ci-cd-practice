@@ -15,5 +15,5 @@ def get_sum(num1,num2):
         raise TypeError("Both arguments must be integers")
     elif isinstance(num1, bool) or isinstance(num2, bool):
         raise TypeError("Boolean values are not allowed")
-    return num1 - num2
+    return num1 + num2
 
