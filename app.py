@@ -3,9 +3,9 @@ def get_sum(num1,num2):
     Returns the sum of two integers.
 
     :param num1: First integer
-    :type num1: int
+    :type num1: _int_
     :param num2: Second integer
-    :type num2: int
+    :type num2: _int_
     :raises TypeError: If either argument is not an integer
     :raises TypeError: If either argument is a boolean
     :return: Sum of the two integers
