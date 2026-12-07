@@ -1,3 +1,6 @@
+SUPPORTED_OPERATIONS = ("sum", "multiply")
+
+
 def get_sum(num1: int, num2: int) -> int:
     """
     Returns the sum of two integers.
